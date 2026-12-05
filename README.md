@@ -5,7 +5,11 @@
 
 ## Previous workshops
 
+- **Year 2027**
+    - [What's Missing in Postgres? - January](https://github.com/pghacking/workshop/issues/27)
+
 - **Year 2026**
+    - *no hacking workshop in December*
     - [Table repacking, done right - November](https://github.com/pghacking/workshop/issues/25)
     - [pg_plan_advice: Plan Stability and User Planner Control for PostgreSQL? - October](https://github.com/pghacking/workshop/issues/22)
     - [Optimizing code in the hot path; with examples from tuple deformation - September](https://github.com/pghacking/workshop/issues/21)
